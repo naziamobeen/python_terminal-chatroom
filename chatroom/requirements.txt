@@ -1,0 +1,3 @@
+# Terminal-based chatroom project
+# Built-in libraries: socket, threading
+python>=3.13
